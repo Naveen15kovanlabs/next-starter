@@ -37,3 +37,5 @@ next-env.d.ts
 /public/assets/third-party-licenses.txt
 
 *storybook.log
+.rush/
+rush-logs/

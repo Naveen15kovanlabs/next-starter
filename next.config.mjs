@@ -2,6 +2,7 @@
 const nextConfig = {
     reactStrictMode: true,
     output: "standalone",
+    outputFileTracingRoot: process.env.APP_TRACING_ROOT || process.cwd(),
     trailingSlash: true,
     logging: {
         fetches: {
