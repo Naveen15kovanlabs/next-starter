@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     reactStrictMode: true,
-    output: "standalone",
+    // Next 15 standalone tracing recreates PNPM links with privileged Windows symlinks.
+    output: process.platform === "win32" ? undefined : "standalone",
     outputFileTracingRoot: process.env.APP_TRACING_ROOT || process.cwd(),
     trailingSlash: true,
     logging: {
